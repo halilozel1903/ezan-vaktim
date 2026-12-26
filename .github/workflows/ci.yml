@@ -17,7 +17,7 @@ jobs:
     name: Test and build
     runs-on: macos-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Test the prayer times
         run: swift test
       - name: Build the app and the widget
@@ -28,8 +28,10 @@ jobs:
           codesign --verify --deep --strict build/Build/Products/Release/EzanVaktim.app
           lipo -archs build/Build/Products/Release/EzanVaktim.app/Contents/MacOS/EzanVaktim
       - name: Draw the widget in every size
-        run: build/Build/Products/Release/EzanVaktim.app/Contents/MacOS/EzanVaktim --previews previews
-      - uses: actions/upload-artifact@v4
+        run: |
+          sudo systemsetup -settimezone Europe/Istanbul
+          build/Build/Products/Release/EzanVaktim.app/Contents/MacOS/EzanVaktim --previews previews
+      - uses: actions/upload-artifact@v7
         with:
           name: previews
           path: previews/
