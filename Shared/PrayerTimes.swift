@@ -135,7 +135,7 @@ public struct PrayerMoment: Sendable {
     public let day: PrayerDay
     public let isKerahat: Bool
 
-    public init(now: Date = .now, latitude: Double, longitude: Double, timeZone: TimeZone = .current) {
+    public init(now: Date = Date(), latitude: Double, longitude: Double, timeZone: TimeZone = .current) {
         self.init(now: now, place: Place(name: "", latitude: latitude, longitude: longitude),
                   calendar: .gregorian(in: timeZone))
     }
