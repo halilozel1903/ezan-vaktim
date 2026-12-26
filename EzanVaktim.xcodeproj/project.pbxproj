@@ -1,0 +1,530 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		02C08ED6314FD423B096D93F /* Place.swift in Sources */ = {isa = PBXBuildFile; fileRef = 397CFBFC2DC21C8AB397D0E9 /* Place.swift */; };
+		16FAC641D3E03748FA383C31 /* EzanVaktimWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 1B64274E90141FC60F9D51F9 /* EzanVaktimWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		1C28708F82636C02AA19DD1F /* PrayerCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 674572456976CEF25B0F92E2 /* PrayerCard.swift */; };
+		1FE490ABF4CC4A5F62723264 /* Formatting.swift in Sources */ = {isa = PBXBuildFile; fileRef = EDD180362B8A380431D736F8 /* Formatting.swift */; };
+		2A5BD79622CED3A8550703BE /* Previews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1CF3FA4638D27C514B7A2A32 /* Previews.swift */; };
+		33BC7E81540FCEDEDCD95D1F /* EzanVaktiWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA68463132685B1B0AC00704 /* EzanVaktiWidget.swift */; };
+		40C99D8713FE4ADC62B5BB98 /* WeekTable.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE56C83550E93D2F08D53091 /* WeekTable.swift */; };
+		4F6B3EDC43FF70A13DFE1549 /* PlaceStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 921F9DA92722FA686A7E4DA4 /* PlaceStore.swift */; };
+		7275E0164792B96324B50741 /* Place.swift in Sources */ = {isa = PBXBuildFile; fileRef = 397CFBFC2DC21C8AB397D0E9 /* Place.swift */; };
+		7805D058D573A11B3DF75F44 /* Formatting.swift in Sources */ = {isa = PBXBuildFile; fileRef = EDD180362B8A380431D736F8 /* Formatting.swift */; };
+		7B0A3151C491E7BEE6D40E17 /* Skyline.swift in Sources */ = {isa = PBXBuildFile; fileRef = C6C0F5CDD586ADDB00257F20 /* Skyline.swift */; };
+		99795702E1A3D7C503D8654E /* Skyline.swift in Sources */ = {isa = PBXBuildFile; fileRef = C6C0F5CDD586ADDB00257F20 /* Skyline.swift */; };
+		B5102E88E56B287AC63542E7 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A4DECFB535E0357FAE604A05 /* Assets.xcassets */; };
+		C113069CD6CD5B147EEC26DA /* PrayerTimes.swift in Sources */ = {isa = PBXBuildFile; fileRef = C199E8859E83A9AE5253CE32 /* PrayerTimes.swift */; };
+		C284A64B0D08FDCA536D623D /* PrayerTimes.swift in Sources */ = {isa = PBXBuildFile; fileRef = C199E8859E83A9AE5253CE32 /* PrayerTimes.swift */; };
+		C7794BF108F52083FD4E166A /* WeekTable.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE56C83550E93D2F08D53091 /* WeekTable.swift */; };
+		E166BD8AE226FB3F08521B9F /* PrayerCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 674572456976CEF25B0F92E2 /* PrayerCard.swift */; };
+		EA2F7743E599219BB4F85A96 /* EzanVaktiApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 34904F0DCE7E260E26C798D0 /* EzanVaktiApp.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		39B1C1BF78EECC8F692600C8 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = DB83EDCFBFD8C98C475AC75C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 9ECC25EA6F34530158680468;
+			remoteInfo = EzanVaktimWidget;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		F2B0D512BFC55130593DACC0 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				16FAC641D3E03748FA383C31 /* EzanVaktimWidget.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		1B64274E90141FC60F9D51F9 /* EzanVaktimWidget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = EzanVaktimWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		1CF3FA4638D27C514B7A2A32 /* Previews.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Previews.swift; sourceTree = "<group>"; };
+		3012EF14E30CBF72F21B1FAA /* App.entitlements */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.entitlements; path = App.entitlements; sourceTree = "<group>"; };
+		34904F0DCE7E260E26C798D0 /* EzanVaktiApp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = EzanVaktiApp.swift; sourceTree = "<group>"; };
+		397CFBFC2DC21C8AB397D0E9 /* Place.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Place.swift; sourceTree = "<group>"; };
+		66BD65505E3C5FBB6FDAC810 /* Widget.entitlements */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.entitlements; path = Widget.entitlements; sourceTree = "<group>"; };
+		674572456976CEF25B0F92E2 /* PrayerCard.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PrayerCard.swift; sourceTree = "<group>"; };
+		814FD8001BFAE63F0D34E907 /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		921F9DA92722FA686A7E4DA4 /* PlaceStore.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PlaceStore.swift; sourceTree = "<group>"; };
+		A4DECFB535E0357FAE604A05 /* Assets.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		C199E8859E83A9AE5253CE32 /* PrayerTimes.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PrayerTimes.swift; sourceTree = "<group>"; };
+		C1B1DCD75216FC677314B49F /* EzanVaktim.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = EzanVaktim.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C6C0F5CDD586ADDB00257F20 /* Skyline.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Skyline.swift; sourceTree = "<group>"; };
+		DA68463132685B1B0AC00704 /* EzanVaktiWidget.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = EzanVaktiWidget.swift; sourceTree = "<group>"; };
+		DB5867DF85E3ED116D480803 /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		EDD180362B8A380431D736F8 /* Formatting.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Formatting.swift; sourceTree = "<group>"; };
+		EE56C83550E93D2F08D53091 /* WeekTable.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = WeekTable.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		276CFE258DA7562AB963731A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		512A1BE105F914F637384D38 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0AE304A0C7FFA646B64210BF = {
+			isa = PBXGroup;
+			children = (
+				899A5A9781A7E36DDBF0ABC5 /* Products */,
+				8D8F5D105F9DE1E610883087 /* Frameworks */,
+				7820D8E18DA44C39A47519A3 /* Shared */,
+				FE42F370F7E1002A5A9EAD11 /* App */,
+				4CC4457D7F046B26572875C8 /* Widget */,
+			);
+			sourceTree = "<group>";
+		};
+		4CC4457D7F046B26572875C8 /* Widget */ = {
+			isa = PBXGroup;
+			children = (
+				DA68463132685B1B0AC00704 /* EzanVaktiWidget.swift */,
+				DB5867DF85E3ED116D480803 /* Info.plist */,
+				66BD65505E3C5FBB6FDAC810 /* Widget.entitlements */,
+			);
+			name = Widget;
+			path = Widget;
+			sourceTree = "<group>";
+		};
+		7820D8E18DA44C39A47519A3 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				EDD180362B8A380431D736F8 /* Formatting.swift */,
+				397CFBFC2DC21C8AB397D0E9 /* Place.swift */,
+				674572456976CEF25B0F92E2 /* PrayerCard.swift */,
+				C199E8859E83A9AE5253CE32 /* PrayerTimes.swift */,
+				C6C0F5CDD586ADDB00257F20 /* Skyline.swift */,
+				EE56C83550E93D2F08D53091 /* WeekTable.swift */,
+			);
+			name = Shared;
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		899A5A9781A7E36DDBF0ABC5 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				C1B1DCD75216FC677314B49F /* EzanVaktim.app */,
+				1B64274E90141FC60F9D51F9 /* EzanVaktimWidget.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		8D8F5D105F9DE1E610883087 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		FE42F370F7E1002A5A9EAD11 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				3012EF14E30CBF72F21B1FAA /* App.entitlements */,
+				A4DECFB535E0357FAE604A05 /* Assets.xcassets */,
+				34904F0DCE7E260E26C798D0 /* EzanVaktiApp.swift */,
+				814FD8001BFAE63F0D34E907 /* Info.plist */,
+				921F9DA92722FA686A7E4DA4 /* PlaceStore.swift */,
+				1CF3FA4638D27C514B7A2A32 /* Previews.swift */,
+			);
+			name = App;
+			path = App;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		9ECC25EA6F34530158680468 /* EzanVaktimWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 40CA0C182A1AFC3CB68DE795 /* Build configuration list for PBXNativeTarget "EzanVaktimWidget" */;
+			buildPhases = (
+				A50372C21069D8A90C46FF7B /* Sources */,
+				276CFE258DA7562AB963731A /* Frameworks */,
+				B4BB00B2909E57A8DD242553 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = EzanVaktimWidget;
+			productName = EzanVaktimWidget;
+			productReference = 1B64274E90141FC60F9D51F9 /* EzanVaktimWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		B06FFCA2FF21DF506B0706EB /* EzanVaktim */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8AC08D46F908404B507492DE /* Build configuration list for PBXNativeTarget "EzanVaktim" */;
+			buildPhases = (
+				F1B34D62B0CA04D8EBDAAF9E /* Sources */,
+				512A1BE105F914F637384D38 /* Frameworks */,
+				FA6CED1057344135B72207E3 /* Resources */,
+				F2B0D512BFC55130593DACC0 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				9DEC665876D827BAC7757CEC /* PBXTargetDependency */,
+			);
+			name = EzanVaktim;
+			productName = EzanVaktim;
+			productReference = C1B1DCD75216FC677314B49F /* EzanVaktim.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		DB83EDCFBFD8C98C475AC75C /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = 7BE27F845C501A7D4FABB72D /* Build configuration list for PBXProject "EzanVaktim" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 0AE304A0C7FFA646B64210BF;
+			minimizedProjectReferenceProxies = 0;
+			preferredProjectObjectVersion = 100;
+			productRefGroup = 899A5A9781A7E36DDBF0ABC5 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				B06FFCA2FF21DF506B0706EB /* EzanVaktim */,
+				9ECC25EA6F34530158680468 /* EzanVaktimWidget */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		B4BB00B2909E57A8DD242553 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FA6CED1057344135B72207E3 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B5102E88E56B287AC63542E7 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A50372C21069D8A90C46FF7B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7805D058D573A11B3DF75F44 /* Formatting.swift in Sources */,
+				7275E0164792B96324B50741 /* Place.swift in Sources */,
+				E166BD8AE226FB3F08521B9F /* PrayerCard.swift in Sources */,
+				C284A64B0D08FDCA536D623D /* PrayerTimes.swift in Sources */,
+				7B0A3151C491E7BEE6D40E17 /* Skyline.swift in Sources */,
+				C7794BF108F52083FD4E166A /* WeekTable.swift in Sources */,
+				33BC7E81540FCEDEDCD95D1F /* EzanVaktiWidget.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F1B34D62B0CA04D8EBDAAF9E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1FE490ABF4CC4A5F62723264 /* Formatting.swift in Sources */,
+				02C08ED6314FD423B096D93F /* Place.swift in Sources */,
+				1C28708F82636C02AA19DD1F /* PrayerCard.swift in Sources */,
+				C113069CD6CD5B147EEC26DA /* PrayerTimes.swift in Sources */,
+				99795702E1A3D7C503D8654E /* Skyline.swift in Sources */,
+				40C99D8713FE4ADC62B5BB98 /* WeekTable.swift in Sources */,
+				EA2F7743E599219BB4F85A96 /* EzanVaktiApp.swift in Sources */,
+				4F6B3EDC43FF70A13DFE1549 /* PlaceStore.swift in Sources */,
+				2A5BD79622CED3A8550703BE /* Previews.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		9DEC665876D827BAC7757CEC /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = EzanVaktimWidget;
+			target = 9ECC25EA6F34530158680468 /* EzanVaktimWidget */;
+			targetProxy = 39B1C1BF78EECC8F692600C8 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		49EB0A623DDAFAB842B18B3D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		4AB81F959AB583134847C04E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = Widget/Widget.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Widget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks @executable_path/../../../../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.halil.ozel.ezanvaktim.widget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		4D2B12B99E4271331FE417E1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = App/App.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.halil.ozel.ezanvaktim;
+				PRODUCT_NAME = EzanVaktim;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		CB542A6CFCCADD0517734112 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		D0EE4168E7FD3907D1162CA5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = Widget/Widget.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Widget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks @executable_path/../../../../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.halil.ozel.ezanvaktim.widget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		DC3D27D59A8AAF473F687631 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = App/App.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.halil.ozel.ezanvaktim;
+				PRODUCT_NAME = EzanVaktim;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		40CA0C182A1AFC3CB68DE795 /* Build configuration list for PBXNativeTarget "EzanVaktimWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4AB81F959AB583134847C04E /* Release */,
+				D0EE4168E7FD3907D1162CA5 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7BE27F845C501A7D4FABB72D /* Build configuration list for PBXProject "EzanVaktim" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				49EB0A623DDAFAB842B18B3D /* Debug */,
+				CB542A6CFCCADD0517734112 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		8AC08D46F908404B507492DE /* Build configuration list for PBXNativeTarget "EzanVaktim" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DC3D27D59A8AAF473F687631 /* Release */,
+				4D2B12B99E4271331FE417E1 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = DB83EDCFBFD8C98C475AC75C /* Project object */;
+}
