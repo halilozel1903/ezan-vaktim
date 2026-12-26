@@ -69,6 +69,31 @@ Testleri çalıştırmak için:
 swift test
 ```
 
+## Vakitleri kendi uygulamanda kullan
+
+Vakit hesabı, başka pakete ihtiyaç duymayan bir Swift paketi olarak da kullanılabilir. Xcode'da **File → Add Package Dependencies**'i seçip bu deponun adresini gir ya da `Package.swift` dosyana ekle:
+
+```swift
+.package(url: "https://github.com/halilozel1903/ezan-vaktim.git", from: "1.0.0")
+```
+
+Ardından `PrayerTimes` ürününü hedefine ekle:
+
+```swift
+import PrayerTimes
+
+let ankara = PrayerMoment(latitude: 39.93, longitude: 32.86)
+
+print(ankara.next.name)              // Öğle
+print(Int(ankara.remaining / 60))    // kalan dakika
+
+for prayer in Prayer.allCases {
+    print(prayer.name, ankara.day.time(prayer))
+}
+```
+
+Saatler, geçerli saat dilimine göredir. Başka bir saat dilimindeki yer için `timeZone:` ver.
+
 ## Vakitler nasıl hesaplanıyor?
 
 Uygulama, bulunduğun yere göre güneşin konumunu hesaplar ve Türkiye'de kullanılan değerleri uygular:
@@ -122,7 +147,7 @@ Menü çubuğundaki panelden uygulamayı kapat ve `EzanVaktim.app`'i Çöp Sepet
 
 ## Katkı
 
-Hata bildirimleri ve pull request'ler memnuniyetle karşılanır. Bir vakit yanlış görünüyorsa şehri, tarihi ve beklediğin saati yaz.
+Hata bildirimleri ve pull request'ler memnuniyetle karşılanır. Önce [katkı rehberine](CONTRIBUTING.md) göz at. Sürümlerdeki değişiklikler [değişiklik günlüğünde](CHANGELOG.md).
 
 ## Lisans
 

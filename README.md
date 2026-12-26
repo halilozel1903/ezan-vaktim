@@ -71,6 +71,31 @@ To run the tests:
 swift test
 ```
 
+## Use the prayer times in your own app
+
+The calculation is also a Swift package without dependencies. In Xcode, choose **File → Add Package Dependencies** and enter the address of this repository, or add it to `Package.swift`:
+
+```swift
+.package(url: "https://github.com/halilozel1903/ezan-vaktim.git", from: "1.0.0")
+```
+
+Then add the `PrayerTimes` product to your target:
+
+```swift
+import PrayerTimes
+
+let ankara = PrayerMoment(latitude: 39.93, longitude: 32.86)
+
+print(ankara.next.name)              // Öğle
+print(Int(ankara.remaining / 60))    // minutes left
+
+for prayer in Prayer.allCases {
+    print(prayer.name, ankara.day.time(prayer))
+}
+```
+
+The times are for the current time zone. For a place in another one, pass `timeZone:`.
+
 ## How the times are calculated
 
 The app works out the position of the sun for your location and applies the values used in Türkiye:
@@ -124,7 +149,7 @@ Quit the app from its menu bar panel and move `EzanVaktim.app` to the Trash. The
 
 ## Contributing
 
-Issues and pull requests are welcome. If a time looks wrong, please include your city, the date and the time you expected.
+Issues and pull requests are welcome. Start with the [contributing guide](CONTRIBUTING.md). Changes in each version are in the [changelog](CHANGELOG.md).
 
 ## License
 
