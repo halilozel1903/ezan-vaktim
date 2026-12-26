@@ -177,10 +177,10 @@ struct PrayerCard: View {
                 Text(timerInterval: moment.now...moment.nextDate, countsDown: true)
             }
         }
-            .font(.system(size: points, weight: .bold, design: .rounded))
-            .monospacedDigit()
-            .lineLimit(1)
-            .minimumScaleFactor(0.6)
-            .foregroundStyle(moment.isUrgent ? Color.gold : .white)
+        .font(.system(size: points, weight: .bold, design: .rounded))
+        .monospacedDigit()
+        .lineLimit(1)
+        .minimumScaleFactor(0.6)
+        .foregroundStyle(moment.isUrgent ? Color.gold : .white)
     }
 }
