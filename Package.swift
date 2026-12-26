@@ -1,13 +1,15 @@
 // swift-tools-version: 5.9
 import PackageDescription
 
-// Only for the tests: the app itself is built with EzanVaktim.xcodeproj.
+// The prayer times as a library. The app itself is built with EzanVaktim.xcodeproj.
 let package = Package(
-    name: "EzanVaktim",
-    platforms: [.macOS(.v14)],
+    name: "ezan-vaktim",
+    products: [
+        .library(name: "PrayerTimes", targets: ["PrayerTimes"]),
+    ],
     targets: [
-        .target(name: "PrayerCore", path: "Shared",
+        .target(name: "PrayerTimes", path: "Shared",
                 exclude: ["Formatting.swift", "PrayerCard.swift", "Skyline.swift", "WeekTable.swift"]),
-        .testTarget(name: "PrayerCoreTests", dependencies: ["PrayerCore"], path: "Tests"),
+        .testTarget(name: "PrayerTimesTests", dependencies: ["PrayerTimes"], path: "Tests"),
     ]
 )

@@ -1,39 +1,47 @@
 import Foundation
 
-enum Prayer: Int, CaseIterable, Identifiable {
+/// The five daily prayers and sunrise, in the order of the day.
+public enum Prayer: Int, CaseIterable, Identifiable, Sendable {
     case imsak, gunes, ogle, ikindi, aksam, yatsi
 
-    var id: Int { rawValue }
+    public var id: Int { rawValue }
 
-    var name: String {
+    /// Turkish name, such as "Öğle".
+    public var name: String {
         ["İmsak", "Güneş", "Öğle", "İkindi", "Akşam", "Yatsı"][rawValue]
     }
 
     /// Name with the Turkish dative suffix, as in "Öğle'ye kalan".
-    var dative: String {
+    public var dative: String {
         ["İmsak'a", "Güneş'e", "Öğle'ye", "İkindi'ye", "Akşam'a", "Yatsı'ya"][rawValue]
     }
 
-    var symbol: String {
+    /// Name of an SF Symbol.
+    public var symbol: String {
         ["sunrise", "sun.horizon.fill", "sun.max.fill", "sun.min.fill", "sunset.fill", "moon.stars.fill"][rawValue]
     }
 }
 
 /// Offline prayer times: 18°/17° twilight angles plus the precaution
 /// offsets (temkin) used by Türkiye's Diyanet.
-struct PrayerDay {
-    let date: Date
-    let times: [Prayer: Date]
+public struct PrayerDay: Sendable {
+    /// Start of the day.
+    public let date: Date
+    public let times: [Prayer: Date]
 
-    func time(_ prayer: Prayer) -> Date { times[prayer]! }
+    public func time(_ prayer: Prayer) -> Date { times[prayer]! }
 
     /// Times when prayer is discouraged:
     /// 45 min after sunrise, just before noon, and 45 min before sunset.
-    var kerahat: [Range<Date>] {
+    public var kerahat: [Range<Date>] {
         func range(_ p: Prayer, _ from: Double, _ to: Double) -> Range<Date> {
             time(p).addingTimeInterval(from * 60)..<time(p).addingTimeInterval(to * 60)
         }
         return [range(.gunes, 0, 45), range(.ogle, -6, 0), range(.aksam, -45, 0)]
+    }
+
+    public init(date: Date, latitude: Double, longitude: Double, timeZone: TimeZone = .current) {
+        self.init(date: date, latitude: latitude, longitude: longitude, calendar: .gregorian(in: timeZone))
     }
 
     init(date: Date, latitude: Double, longitude: Double, calendar: Calendar) {
@@ -116,16 +124,21 @@ private struct Sun {
     }
 }
 
-/// Everything the UI needs to know about one moment.
-struct PrayerMoment {
-    let now: Date
-    let current: Prayer
-    let currentStart: Date
-    let next: Prayer
-    let nextDate: Date
+/// The current and the next prayer at one moment.
+public struct PrayerMoment: Sendable {
+    public let now: Date
+    public let current: Prayer
+    public let currentStart: Date
+    public let next: Prayer
+    public let nextDate: Date
     /// The day the next prayer belongs to. After Yatsı this is already tomorrow.
-    let day: PrayerDay
-    let isKerahat: Bool
+    public let day: PrayerDay
+    public let isKerahat: Bool
+
+    public init(now: Date = .now, latitude: Double, longitude: Double, timeZone: TimeZone = .current) {
+        self.init(now: now, place: Place(name: "", latitude: latitude, longitude: longitude),
+                  calendar: .gregorian(in: timeZone))
+    }
 
     init(now: Date, place: Place, calendar: Calendar = .prayer) {
         func day(_ offset: Int) -> PrayerDay {
@@ -145,9 +158,9 @@ struct PrayerMoment {
         currentStart = all[max(i - 1, 0)].date
     }
 
-    enum State { case past, active, next, upcoming }
+    public enum State: Sendable { case past, active, next, upcoming }
 
-    func state(_ prayer: Prayer) -> State {
+    public func state(_ prayer: Prayer) -> State {
         if prayer == next { return .next }
         if prayer == current { return .active }
         // During Yatsı the list already looks ahead, so nothing in it has passed.
@@ -155,19 +168,20 @@ struct PrayerMoment {
     }
 
     /// State of one exact prayer time, on any day.
-    func state(at date: Date) -> State {
+    public func state(at date: Date) -> State {
         if date == nextDate { return .next }
         if date == currentStart { return .active }
         return date < currentStart ? .past : .upcoming
     }
 
     /// The active period shows when it began, everything else its time on `day`.
-    func time(_ prayer: Prayer) -> Date {
+    public func time(_ prayer: Prayer) -> Date {
         prayer == current ? currentStart : day.time(prayer)
     }
 
-    var remaining: TimeInterval { nextDate.timeIntervalSince(now) }
-    var isUrgent: Bool { remaining <= 30 * 60 }
+    public var remaining: TimeInterval { nextDate.timeIntervalSince(now) }
+    /// Half an hour or less is left.
+    public var isUrgent: Bool { remaining <= 30 * 60 }
 }
 
 /// The moments at which the widget has to look different. The countdown ticks by
@@ -193,6 +207,12 @@ enum WidgetTimeline {
 }
 
 extension Calendar {
+    static func gregorian(in timeZone: TimeZone) -> Calendar {
+        var c = Calendar(identifier: .gregorian)
+        c.timeZone = timeZone
+        return c
+    }
+
     /// Gregorian, in the Mac's current time zone, whatever the system calendar is.
     static var prayer: Calendar {
         var c = Calendar(identifier: .gregorian)

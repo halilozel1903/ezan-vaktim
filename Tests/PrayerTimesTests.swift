@@ -1,5 +1,5 @@
 import XCTest
-@testable import PrayerCore
+@testable import PrayerTimes
 
 final class PrayerTimesTests: XCTestCase {
     private var calendar: Calendar = {
