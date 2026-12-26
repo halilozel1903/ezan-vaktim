@@ -53,7 +53,7 @@ macOS 14 Sonoma veya üstü gerekir. Apple silicon ve Intel Mac'lerde çalışı
 
 ## Kaynaktan derleme
 
-Xcode 16 veya üstü yeterli; Apple geliştirici hesabı gerekmez.
+Xcode 16 veya üstü yeterli (26 ve 27 ile denendi); Apple geliştirici hesabı gerekmez.
 
 ```bash
 git clone https://github.com/halilozel1903/ezan-vaktim.git

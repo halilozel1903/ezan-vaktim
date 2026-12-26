@@ -55,7 +55,7 @@ You need macOS 14 Sonoma or later, on Apple silicon or Intel.
 
 ## Build from source
 
-You need Xcode 16 or later. You don't need an Apple developer account.
+You need Xcode 16 or later (tested with 26 and 27). You don't need an Apple developer account.
 
 ```bash
 git clone https://github.com/halilozel1903/ezan-vaktim.git
