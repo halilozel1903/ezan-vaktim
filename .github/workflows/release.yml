@@ -1,15 +1,16 @@
 name: Release
 
+# Publish a release on GitHub, and this adds the built app to it.
 on:
-  push:
-    tags: ['v*']
+  release:
+    types: [published]
 
 permissions:
   contents: write
 
 jobs:
-  release:
-    name: Build and publish
+  build:
+    name: Build and attach the app
     runs-on: macos-latest
     steps:
       - uses: actions/checkout@v7
@@ -22,9 +23,7 @@ jobs:
           codesign --verify --deep --strict build/Build/Products/Release/EzanVaktim.app
           ditto -c -k --keepParent build/Build/Products/Release/EzanVaktim.app EzanVaktim.zip
           shasum -a 256 EzanVaktim.zip | tee EzanVaktim.zip.sha256
-      - name: Publish
+      - name: Attach
         env:
           GH_TOKEN: ${{ github.token }}
-        run: >
-          gh release create "$GITHUB_REF_NAME" EzanVaktim.zip EzanVaktim.zip.sha256
-          --title "Ezan Vaktim ${GITHUB_REF_NAME#v}" --notes-file docs/release-notes.md
+        run: gh release upload "$GITHUB_REF_NAME" EzanVaktim.zip EzanVaktim.zip.sha256
