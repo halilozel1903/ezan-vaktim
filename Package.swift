@@ -6,7 +6,8 @@ let package = Package(
     name: "EzanVaktim",
     platforms: [.macOS(.v14)],
     targets: [
-        .target(name: "PrayerCore", path: "Shared", sources: ["PrayerTimes.swift", "Place.swift"]),
+        .target(name: "PrayerCore", path: "Shared",
+                exclude: ["Formatting.swift", "PrayerCard.swift", "Skyline.swift", "WeekTable.swift"]),
         .testTarget(name: "PrayerCoreTests", dependencies: ["PrayerCore"], path: "Tests"),
     ]
 )
