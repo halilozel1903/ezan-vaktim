@@ -27,6 +27,13 @@ enum Format {
         return minutes >= 60 ? "\(minutes / 60) sa \(minutes % 60) dk" : "\(minutes) dk"
     }
 
+    /// "2:14:00", the way the system timer writes it.
+    static func countdown(_ interval: TimeInterval) -> String {
+        let s = max(0, Int(interval))
+        let (h, m) = (s / 3600, s / 60 % 60)
+        return h > 0 ? String(format: "%d:%02d:%02d", h, m, s % 60) : String(format: "%d:%02d", m, s % 60)
+    }
+
     private static func make(_ pattern: String, calendar: Calendar = .prayer) -> DateFormatter {
         let f = DateFormatter()
         f.calendar = calendar

@@ -170,7 +170,13 @@ struct PrayerCard: View {
 
     /// Ticks every second on its own, without widget refreshes.
     private func countdown(_ points: CGFloat) -> some View {
-        Text(timerInterval: moment.now...moment.nextDate, pauseTime: isStill ? moment.now : nil, countsDown: true)
+        Group {
+            if isStill {
+                Text(Format.countdown(moment.remaining))
+            } else {
+                Text(timerInterval: moment.now...moment.nextDate, countsDown: true)
+            }
+        }
             .font(.system(size: points, weight: .bold, design: .rounded))
             .monospacedDigit()
             .lineLimit(1)
