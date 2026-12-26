@@ -1,0 +1,25 @@
+name: Bug / Hata
+description: Something in the app or the widget doesn't work.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect? / Ne oldu, ne bekliyordun?
+      description: A screenshot helps. / Ekran görüntüsü işe yarar.
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where? / Nerede?
+      options: [Small widget, Medium widget, Large widget, Extra large widget, Menu bar, Installation]
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: App and macOS version / Uygulama ve macOS sürümü
+      placeholder: 1.0.0, macOS 26.2
+    validations:
+      required: true

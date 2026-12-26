@@ -1,0 +1,29 @@
+name: Wrong prayer time / Yanlış vakit
+description: A time differs from the official one by more than 2 minutes.
+labels: [bug]
+body:
+  - type: input
+    id: place
+    attributes:
+      label: City and district / İl ve ilçe
+      placeholder: Ankara, Çankaya
+    validations:
+      required: true
+  - type: input
+    id: date
+    attributes:
+      label: Date / Tarih
+      placeholder: 2026-12-26
+    validations:
+      required: true
+  - type: textarea
+    id: times
+    attributes:
+      label: Shown and expected times / Görünen ve beklenen saatler
+      placeholder: "İkindi: 15:28, expected 15:33"
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Link to the official time / Resmî vaktin bağlantısı
